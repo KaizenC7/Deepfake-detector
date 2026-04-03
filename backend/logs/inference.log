@@ -1,0 +1,151 @@
+2026-04-01 23:37:59 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:38:27 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:38:29 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:38:40 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:41:17 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:41:18 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:41:25 | ERROR | inference | Model loading error: Model file corrupted or incomplete at C:\Users\siddh\Downloads\RawNetLite_Frontend\deepfake-full\backend\models\rawnetlite_model.pt. Please retrain the model or ensure it was saved properly. Error: PytorchStreamReader failed reading zip archive: unsupported multidisk archive. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.
+2026-04-01 23:49:00 | INFO | inference | Model reloaded.
+2026-04-01 23:49:32 | INFO | inference | Prediction: real  confidence=0.0028
+2026-04-01 23:50:05 | INFO | inference | Prediction: real  confidence=0.0203
+2026-04-01 23:51:28 | INFO | inference | Prediction: real  confidence=0.0107
+2026-04-02 00:04:42 | INFO | inference | Model reloaded.
+2026-04-02 00:05:02 | INFO | inference | Prediction: real  confidence=0.0107
+2026-04-02 00:22:52 | INFO | inference | Prediction: real  confidence=0.0028
+2026-04-02 00:23:06 | INFO | inference | Prediction: real  confidence=0.0107
+2026-04-02 00:54:16 | INFO | inference | Model reloaded.
+2026-04-02 00:54:46 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:54:46 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:54:46 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296570>: Format not recognised.
+2026-04-02 00:55:00 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:00 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:00 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:03 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:03 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:03 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:06 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:06 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:06 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:09 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:09 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:09 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:12 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:12 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:12 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:15 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:15 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:15 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:18 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:18 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:18 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F2964D0>: Format not recognised.
+2026-04-02 00:55:18 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 00:55:18 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 00:55:18 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296520>: Format not recognised.
+2026-04-02 05:31:59 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:31:59 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:31:59 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296D90>: Format not recognised.
+2026-04-02 05:32:02 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:02 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:02 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296570>: Format not recognised.
+2026-04-02 05:32:05 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:05 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:05 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CF0>: Format not recognised.
+2026-04-02 05:32:08 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:08 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:08 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C50>: Format not recognised.
+2026-04-02 05:32:11 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:11 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:11 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C00>: Format not recognised.
+2026-04-02 05:32:14 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:14 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:14 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296D90>: Format not recognised.
+2026-04-02 05:32:17 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:17 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:17 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296D90>: Format not recognised.
+2026-04-02 05:32:20 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:20 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:20 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296D90>: Format not recognised.
+2026-04-02 05:32:23 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:23 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:23 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CA0>: Format not recognised.
+2026-04-02 05:32:26 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:26 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:26 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296E30>: Format not recognised.
+2026-04-02 05:32:29 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:29 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:29 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CA0>: Format not recognised.
+2026-04-02 05:32:32 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:32 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:32 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296B60>: Format not recognised.
+2026-04-02 05:32:35 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:35 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:35 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C00>: Format not recognised.
+2026-04-02 05:32:38 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:38 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:38 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296DE0>: Format not recognised.
+2026-04-02 05:32:41 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:41 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:41 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CA0>: Format not recognised.
+2026-04-02 05:32:44 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:44 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:44 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296B60>: Format not recognised.
+2026-04-02 05:32:47 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:47 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:47 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C00>: Format not recognised.
+2026-04-02 05:32:50 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:50 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:50 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296DE0>: Format not recognised.
+2026-04-02 05:32:53 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:53 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:53 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CA0>: Format not recognised.
+2026-04-02 05:32:56 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:56 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:56 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296B60>: Format not recognised.
+2026-04-02 05:32:59 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:32:59 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:32:59 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C00>: Format not recognised.
+2026-04-02 05:33:02 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:33:02 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:33:02 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296B60>: Format not recognised.
+2026-04-02 05:33:03 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:33:03 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:33:03 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296B60>: Format not recognised.
+2026-04-02 05:33:05 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:33:05 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:33:05 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C00>: Format not recognised.
+2026-04-02 05:33:08 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:33:08 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:33:08 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296C50>: Format not recognised.
+2026-04-02 05:33:11 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 05:33:11 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 05:33:11 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x000002926F296CA0>: Format not recognised.
+2026-04-02 08:56:28 | INFO | inference | Model reloaded.
+2026-04-02 08:57:54 | INFO | inference | Prediction: real  fake_prob=0.0107  format=.wav
+2026-04-02 08:59:23 | INFO | inference | Model reloaded.
+2026-04-02 09:10:11 | INFO | inference | Model reloaded.
+2026-04-02 09:23:31 | INFO | inference | Model reloaded.
+2026-04-02 09:33:52 | INFO | inference | Model reloaded.
+2026-04-02 09:40:22 | INFO | inference | Model reloaded.
+2026-04-02 09:40:45 | INFO | inference | Model reloaded.
+2026-04-02 09:45:06 | INFO | inference | Prediction: real  fake_prob=0.0107  format=.wav
+2026-04-02 09:45:18 | INFO | inference | Prediction: real  fake_prob=0.0028  format=.wav
+2026-04-02 10:43:57 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 10:43:57 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 10:43:57 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F834B150>: Format not recognised.
+2026-04-02 10:44:00 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 10:44:00 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 10:44:00 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F834B790>: Format not recognised.
+2026-04-02 10:44:02 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 10:44:02 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 10:44:02 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F834B790>: Format not recognised.
+2026-04-02 11:17:29 | INFO | inference | Prediction: real  fake_prob=0.0107  format=.wav
+2026-04-02 11:18:47 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 11:18:47 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 11:18:47 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F8354360>: Format not recognised.
+2026-04-02 11:18:50 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 11:18:50 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 11:18:50 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F8354130>: Format not recognised.
+2026-04-02 11:18:51 | INFO | inference | librosa failed on .webm — attempting ffmpeg conversion
+2026-04-02 11:18:51 | ERROR | inference | ffmpeg conversion failed: [WinError 2] The system cannot find the file specified
+2026-04-02 11:18:51 | ERROR | inference | soundfile fallback failed: Error opening <_io.BytesIO object at 0x00000230F8354220>: Format not recognised.
+2026-04-02 11:32:42 | INFO | inference | Model reloaded.
